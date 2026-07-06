@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0A0A0A</color>
+    <color name="bg_surface">#1A1A1E</color>
+    <color name="bg_card">#151518</color>
+    <color name="neon_green">#39FF14</color>
+    <color name="neon_cyan">#00F0FF</color>
+    <color name="neon_pink">#FF2E9F</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="rest_grey">#3A3A3A</color>
+    <color name="error_red">#FF4C4C</color>
+
+    <!-- premium gradient stops -->
+    <color name="grad_top">#0D0D12</color>
+    <color name="grad_mid">#161226</color>
+    <color name="grad_bottom">#1B0F22</color>
+    <color name="grad_card_top">#1E1B2E</color>
+    <color name="grad_card_bottom">#141018</color>
+    <color name="grad_accent_a">#39FF14</color>
+    <color name="grad_accent_b">#00F0FF</color>
+    <color name="grad_accent_c">#7A2BFF</color>
+</resources>
